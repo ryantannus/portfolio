@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ryan Tannus | Portfolio</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script> -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-gradient-to-b from-stone-100 to-transparent dark:from-stone-900 dark:to-stone-950 
+ bg-white text-sky-800 dark:bg-black dark:text-white transition-colors duration-300">
+    <main class="px-6 md:px-16 py-10 space-y-20">
+
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+            <!-- about card -->
+            <div id="hero" class="rounded-2xl p-8 bg-white dark:bg-stone-900 ring-1 ring-stone-200 dark:ring-stone-700">
+
+                <!-- header row: title + socials -->
+                <div class="flex items-start justify-between gap-4 mb-4">
+                    <h1 class="text-4xl md:text-4xl font-bold leading-tight">
+                        Hi, I'm Ryan Tannus
+                    </h1>
+
+                    <div id="socials-container" class="flex flex-row-reverse items-center gap-2 shrink-0">
+                        <a href="https://github.com/donato-fiore" target="_blank" rel="noreferrer"
+                            class="rounded-xl p-2.5
+                                                                                                        text-sky-800 dark:text-sky-200
+                                                                                                        ring-1 ring-transparent
+                                                                                                        transition-all
+                                                                                                        hover:ring-sky-300 dark:hover:ring-sky-600
+                                                                                                        hover:bg-sky-200 dark:hover:bg-sky-700">
+                            <i data-lucide="github" class="w-9 h-9"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <p class="text-2xl text-sky-600 dark:text-sky-400 mb-6">
+                    DESCRIPTION
+                </p>
+
+                <div class="flex flex-col md:flex-row items-center gap-4">
+                    <div class="flex shrink-0 items-center gap-2 self-start rounded-full px-3 py-1.5 text-xs 
+                                text-sky-800 dark:text-sky-200 
+                                bg-sky-100 dark:bg-sky-800 
+                                ring-1 ring-sky-300 dark:ring-sky-600
+                                md:text-sm">
+                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                        <span class="font-medium">New York</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- skills card -->
+            <div id="skills"
+                class="rounded-2xl p-8 bg-white dark:bg-stone-900 ring-1 ring-stone-200 dark:ring-stone-700">
+                <div class="flex gap-4 items-center mb-8">
+                    <i data-lucide="sparkles" class="w-8 h-8"></i>
+                    <h2 class="text-4xl font-bold">Skills</h2>
+                </div>
+
+                <div id="skills-container" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Skills rendered from JS -->
+                </div>
+            </div>
+
+        </section>
+
+        <!-- projects -->
+        <section id="projects">
+            <div class="rounded-2xl p-8 bg-white dark:bg-stone-900 ring-1 ring-stone-200 dark:ring-stone-700">
+                <div class="flex gap-4 items-center mb-8">
+                    <i data-lucide="folder-git-2" class="w-8 h-8"></i>
+                    <h2 class="text-4xl font-bold">Projects</h2>
+                </div>
+
+                <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Projects rendered from JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
